@@ -145,6 +145,11 @@ Wniebowstąpienie Pańskie* | 2016-04-23 | [2016](http://divinumofficium.com/cgi
 Piątek po Wniebowstąpieniu* | 2016-04-23 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-6-2016)
 Sobota po Wniebowstąpieniu* | 2016-04-23 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-7-2016)
 Niedziela po Wniebowstąpieniu* | 2016-04-23 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-8-2016)
+Poniedziałek po Wniebowstąpieniu* | 2016-05-07 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-9-2016)
+Wtorek po Wniebowstąpieniu* | 2016-05-07 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-10-2016)
+Środa po Wniebowstąpieniu* | 2016-05-07 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-11-2016)
+Czwartek w tygodniu po Wniebowstąpieniu* | 2016-05-07 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-12-2016)
+Piątek w tygodniu po Wniebowstąpieniu* | 2016-05-07 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-13-2016)
 
 ## Okres po Zesłaniu
 
@@ -247,4 +252,4 @@ Części wspólne* | 2016-04-23 | -
 
 \* braki w Matutinum
 
-###### Data ostatniej aktualizacji tej strony: 2016-04-30
+###### Data ostatniej aktualizacji tej strony: 2016-05-07
