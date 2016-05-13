@@ -150,6 +150,18 @@ Wtorek po Wniebowstąpieniu* | 2016-05-07 | [2016](http://divinumofficium.com/cg
 Środa po Wniebowstąpieniu* | 2016-05-07 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-11-2016)
 Czwartek w tygodniu po Wniebowstąpieniu* | 2016-05-07 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-12-2016)
 Piątek w tygodniu po Wniebowstąpieniu* | 2016-05-07 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-13-2016)
+Wigilja Pięćdziesiątnicy* | 2016-05-13 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-14-2016)
+Niedziela Pięćdziesiątnicy | 2016-05-13 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-15-2016)
+Dzień II w oktawie Pięćdziesiątnicy | 2016-05-13 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-16-2016)
+Dzień III w oktawie Pięćdziesiątnicy | 2016-05-13 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-17-2016)
+Środa Suchych Dni Pięćdziesiątnicy | 2016-05-13 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-18-2016)
+Czwartek w oktawie Pięćdziesiątnicy | 2016-05-13 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-19-2016)
+Piątek Suchych Dni Pięćdziesiątnicy | 2016-05-13 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-20-2016)
+Sobota Suchych Dni Pięćdziesiątnicy | 2016-05-13 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-21-2016)
+Niedziela Trójcy Przenajświętszej* | 2016-05-13 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-22-2016)
+Poniedziałek I tygodnia po Oktawie Pięćdziesiątnicy* | 2016-05-13 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-23-2016)
+Wtorek I tygodnia po Oktawie Pięćdziesiątnicy* | 2016-05-13 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-24-2016)
+Środa I tygodnia po Oktawie Pięćdziesiątnicy* | 2016-05-13 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-25-2016)
 
 ## Okres po Zesłaniu
 
