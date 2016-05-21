@@ -167,6 +167,15 @@ Wtorek I tygodnia po Oktawie Pięćdziesiątnicy* | 2016-05-13 | [2016](http://d
 
 Tekst | Data dodania | Link
 ----- | -------------|-----
+Boże Ciało (z oktawą* przed 1960) | 2016-05-21 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-26-2016)
+Piątek I tygodnia po Oktawie Pięćdziesiątnicy* | 2016-05-21 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-27-2016)
+Sobota I tygodnia po Oktawie Pięćdziesiątnicy* | 2016-05-21 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-28-2016)
+II Niedziela po Pięćdziesiątnicy* | 2016-05-21 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-29-2016)
+Poniedziałek II tygodnia po Pięćdziesiątnicy* | 2016-05-21 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-30-2016)
+Wtorek II tygodnia po Pięćdziesiątnicy* | 2016-05-21 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-20-2017)
+Środa II tygodnia po Pięćdziesiątnicy* | 2016-05-21 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-1-2016)
+Czwartek II tygodnia po Pięćdziesiątnicy* | 2016-05-21 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-2-2016)
+Najświętszego Serca Pana Naszego Jezusa Chrystusa | 2016-05-21 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-3-2016)
 14. Niedziela po Zesłaniu* | 2015-11-09 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=8-21-2016)
 15. Niedziela po Zesłaniu* | 2015-11-09 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=8-28-2016)
 16. Niedziela po Zesłaniu* | 2015-11-09 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=9-4-2016)
@@ -264,4 +273,4 @@ Części wspólne* | 2016-04-23 | -
 
 \* braki w Matutinum
 
-###### Data ostatniej aktualizacji tej strony: 2016-05-13
+###### Data ostatniej aktualizacji tej strony: 2016-05-21
