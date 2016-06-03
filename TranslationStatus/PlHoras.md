@@ -258,6 +258,32 @@ Tekst | Data dodania | Link
 05.05 - Św. Piusa V Papieża i Wyznawcy* | 2016-04-23 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-5-2017)
 05.06 - Św. Jana Apostoła przed Bramą Latyńską* (1955) | 2016-04-23 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Reduced%201955&lang2=Polski&browsertime=5-6-2016)
 05.07 - Św. Stanisława Biskupa i Męczennika* | 2016-04-23 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-7-2016)
+06.02 - Śś. Marcelina, Piotra i Erazma Męczenników* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-2-2016)
+06.04 - Św. Franciszka Caracciolo Wyznawcy* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-4-2016)
+06.05 - Św. Bonifacego Biskupa i Męczennika* | 2016-06-03 | [2018](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-5-2018)
+06.06 - Św. Norberta Biskupa i Wyznawcy* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-6-2016)
+06.09 - Śś. Prima i Felicjana Męczenników* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-9-2016)
+06.10 - Św. Małgorzaty, Królowej Szkockiej* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-10-2016)
+06.11 - Św. Barnaby Apostoła* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-11-2016)
+06.12 - Św. Jana a Facundo Wyznawcy* | 2016-06-03 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-12-2017)
+06.12 - Śś Basilidesa, Cyrina, Nabora i Nazarjusza, Męczenników (Trident 1570)* | 2016-06-03 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Trident%201570&lang2=Polski&browsertime=6-12-2017)
+06.13 - Św. Antoniego z Padwy, Wyznawcy i Doktora Kościóła* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-13-2016)
+06.14 - Św. Bazylego Wielkiego, Wyznawcy i Doktora Kościóła* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-14-2016)
+06.15 - Śś. Wita, Modesta i Krescencji Męczenników* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-15-2016)
+06.18 - Św. Efrema Syryjczyka Wyznawcy i Doktora Kościóła* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-18-2016)
+06.18 - Śś. Marka i Marceliana Męczenników (Trident 1910)* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Trident%201910&lang2=Polski&browsertime=6-18-2016)
+06.19 - Św. Juljany Falconieri Dziewicy* | 2016-06-03 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-19-2017)
+06.19 - Śś. Gerwazego i Protazego Męczenników (Trident 1570)* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Reduced%201570&lang2=Polski&browsertime=6-19-2016)
+06.21 - Św. Alojzego Gonzagi Wyznawcy* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-21-2016)
+06.22 - Św. Paulina Biskupa i Wyznawcy* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-22-2016)
+06.23 - Wigilja Św. Jana Chrzciciela | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-23-2016)
+06.24 - Narodzenie Św. Jana Chrzciciela* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-24-2016)
+06.25 - Św. Wilhelma Opata* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-25-2016)
+06.26 - Śś. Jana i Pawła Męczenników* | 2016-06-03 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-26-2017)
+06.28 - Św. Ireneusza Biskupa i Męczennika (Reduced 1955)* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Reduced%201955&lang2=Polski&browsertime=6-28-2016)
+06.28 - Wigilia Śś. Apostołów Piotra i Pawła* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-28-2016)
+06.29 - Śś. Apostołów Piotra i Pawła* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-29-2016)
+06.30 - Komemoracja Św. Pawła Apostoła* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-30-2016)
 11.11 - Świętego Marcina, Biskupa i Wyznawcy* | 2015-11-11 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-11-2016)
 11.21 - Ofiarowanie Najświętszej Maryi Panny* | 2015-11-20 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-21-2016)
 11.25 - Świętej Katarzyny, Dziewicy i Męczennicy* | 2015-11-23 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-25-2016)
@@ -277,4 +303,4 @@ Części wspólne* | 2016-04-23 | -
 
 \* braki w Matutinum
 
-###### Data ostatniej aktualizacji tej strony: 2016-05-30
+###### Data ostatniej aktualizacji tej strony: 2016-06-03
