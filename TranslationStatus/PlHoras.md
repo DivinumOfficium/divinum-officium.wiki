@@ -1,6 +1,6 @@
 # Divinumofficium.com - status polskiego tłumaczenia tekstów brewiarza
 
-W najbliższym czasie można spodziewać się wotyw (Officium Defunctorum, Parvum B.M.V, Officium Dedicationis Ecclesiae).
+W planach, poza nowymi propriami, jest dodanie brakujących wotyw: Parvum B.M.V, Officium Dedicationis Ecclesiae).
 
 Brewiarz monastyczny jest niekompletny (brakuje na przykład źródeł hymnów). Priorytetem jest doprowadzenie brewiarza wg rubryk 1960 (obecnie obowiązujących) do funkcjonalności diurnału (wszystko poza Matutinum).
 
@@ -346,7 +346,8 @@ Modlitwy przed i po oficjum | 2015-09-22 | -
 Części stałe (ordinarium) | 2015-11-25 | -
 Psałterz | 2016-01-02 | -
 Części wspólne* | 2016-04-23 | -
+Oficjum za zmarłych | 2016-06-17 | [Defunctorum](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&votive=C9)
 
 \* braki w Matutinum
 
-###### Data ostatniej aktualizacji tej strony: 2016-06-07
+###### Data ostatniej aktualizacji tej strony: 2016-06-17
