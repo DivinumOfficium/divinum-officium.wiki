@@ -254,8 +254,20 @@ Wtorek XIII tygodnia po Oktawie Pięćdziesiątnicy | 2016-07-01 | [2017](http:/
 Czwartek XIII tygodnia po Oktawie Pięćdziesiątnicy | 2016-07-01 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=08-18-2016)
 Piątek XIII tygodnia po Oktawie Pięćdziesiątnicy | 2016-07-01 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=08-19-2016)
 Sobota XIII tygodnia po Oktawie Pięćdziesiątnicy | 2016-07-01 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=08-20-2016)
-14. Niedziela po Zesłaniu* | 2015-11-09 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=8-21-2016)
-15. Niedziela po Zesłaniu* | 2015-11-09 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=8-28-2016)
+Niedziela XIV po Pięćdziesiątnicy* | 2016-08-04 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=08-21-2016)
+Poniedziałek XIV tygodnia po Oktawie Pięćdziesiątnicy | 2016-08-04 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=9-11-2017)
+Wtorek XIV tygodnia po Oktawie Pięćdziesiątnicy | 2016-08-04 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=08-23-2016)
+Środa XIV tygodnia po Oktawie Pięćdziesiątnicy | 2016-08-04 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=9-13-2017)
+Czwartek XIV tygodnia po Oktawie Pięćdziesiątnicy | 2016-08-04 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=08-25-2016)
+Piątek XIV tygodnia po Oktawie Pięćdziesiątnicy | 2016-08-04 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=08-26-2016)
+Sobota XIV tygodnia po Oktawie Pięćdziesiątnicy | 2016-08-04 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=08-27-2016)
+Niedziela XV po Pięćdziesiątnicy* | 2016-08-04 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=08-28-2016)
+Poniedziałek XV tygodnia po Oktawie Pięćdziesiątnicy | 2016-08-04 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=08-29-2016)
+Wtorek XV tygodnia po Oktawie Pięćdziesiątnicy | 2016-08-04 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=08-30-2016)
+Środa XV tygodnia po Oktawie Pięćdziesiątnicy | 2016-08-04 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=08-31-2016)
+Czwartek XV tygodnia po Oktawie Pięćdziesiątnicy | 2016-08-04 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=09-01-2016)
+Piątek XV tygodnia po Oktawie Pięćdziesiątnicy | 2016-08-04 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=09-02-2016)
+Sobota XV tygodnia po Oktawie Pięćdziesiątnicy | 2016-08-04 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=09-03-2016)
 16. Niedziela po Zesłaniu* | 2015-11-09 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=9-4-2016)
 17. Niedziela po Zesłaniu* | 2015-11-09 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=9-11-2016)
 18. Niedziela po Zesłaniu* | 2015-11-09 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=9-18-2016)
@@ -446,4 +458,4 @@ Oficjum za zmarłych | 2016-06-17 | [Defunctorum](http://divinumofficium.com/cgi
 
 \* braki w Matutinum
 
-###### Data ostatniej aktualizacji tej strony: 2016-07-30
+###### Data ostatniej aktualizacji tej strony: 2016-08-04
