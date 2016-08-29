@@ -536,6 +536,9 @@ Części stałe (ordinarium) | 2015-11-25 | -
 Psałterz | 2016-01-02 | -
 Części wspólne* | 2016-04-23 | -
 Oficjum za zmarłych | 2016-06-17 | [Defunctorum](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&votive=C9)
+Oficjum na poświęcenie kościoła | 2016-08-29 | [Dedicationis](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&votive=C8)
+Małe Oficjum o NMP | 2016-08-29 | [Parvum B.M.V](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&votive=C12)
+
 
 \* braki w Matutinum
 
