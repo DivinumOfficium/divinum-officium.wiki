@@ -1,7 +1,5 @@
 # Divinumofficium.com - status polskiego tłumaczenia tekstów brewiarza
 
-W planach, poza nowymi propriami, jest dodanie brakujących wotyw: Parvum B.M.V, Officium Dedicationis Ecclesiae).
-
 Brewiarz monastyczny jest niekompletny (brakuje na przykład źródeł hymnów). Priorytetem jest doprowadzenie brewiarza wg rubryk 1960 (obecnie obowiązujących) do funkcjonalności diurnału (wszystko poza Matutinum).
 
 Niektóre linki w Sanktorale prowadzą do wersji oficjum z roku 1955, pomimo ich obecności w nowszych. Chodzi o to, by móc podejrzeć teksty Matutinum, co jest niemożliwe w nowszych rubrykach, z uwagi na coroczną precedencję ferii Wielkiego Postu. Ogólnie starałem się dobierać linki tak, by rzeczywiście prowadziły do danego oficjum. W przypadku ferii (zwłaszcza poza Wielkim Postem) jest to jednak utrudnione, więc szukam zwykle dnia, w którym następuje okurencja ze świętem co najwyżej trzeciej klasy (czytania biblijne są wtedy z ferii).
@@ -519,6 +517,33 @@ Tekst | Data dodania | Link
 09.28 - Św. Wacława Króla i Męczennika* | 2016-08-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=09-28-2016)
 09.29 - Dedykacja Św. Michała Archanioła* | 2016-08-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=09-29-2016)
 09.30 - Św. Hieronima Kapłana Wyznawcy i Doktora Kościoła* | 2016-08-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=09-30-2016)
+10.01 - Św. Remigjusza Biskupa Wyznawcy** | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-01-2016)
+10.02 - Śś. Aniołów Stróżów** | 2016-09-26 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-02-2017)
+10.03 - Św. Teresy od Dzieciątka Jezus, Dziewicy** | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-03-2016)
+10.04 - Św. Franciszka Wyznawcy* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-04-2016)
+10.05 - Śś. Placyda i Towarzyszy Męczenników* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-05-2016)
+10.06 - Św. Brunona Wyznawcy* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-06-2016)
+10.07 - Najświętszej Panny Marji Różańcowej* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-07-2016)
+10.07 - Św. Marka Papieża Wyznawcy (Trident 1570)* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Trident%201570&lang2=Polski&browsertime=10-07-2016)
+10.09 - Św. Dionizego Biskupa, Rustyka i Eleuterjusza Męczenników (Trident 1910)* | 2016-09-26 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Trident%201910&lang2=Polski&browsertime=10-09-2017)
+10.10 - Św. Franciszka Borgjasza Wyznawcy* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-10-2016)
+10.11 - Macierzyństwa Najświętszej Marji Panny* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-11-2016)
+10.13 - Św. Edwarda Króla i Wyznawcy* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-13-2016)
+10.14 - Św. Kaliksta Papieża i Męczennika* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-14-2016)
+10.15 - Św. Teresy Dziewicy* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-15-2016)
+10.16 - Św. Jadwigi Wdowy* | 2016-09-26 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-16-2017)
+10.17 - Św. Małgorzaty Marji Alacoque Dziewicy* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-17-2016)
+10.18 - Św. Łukasza Ewangelisty* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-18-2016)
+10.19 - Św. Piotra z Alcantary Wyznawcy* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-19-2016)
+10.20 - Św. Jana Kantego Wyznawcy* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-20-2016)
+10.21 - Św. Hilarjona Opata* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-21-2016)
+10.24 - Św. Rafała Archanioła* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-24-2016)
+10.25 - Śś. Chryzanta i Darji Męczenników* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-25-2016)
+10.26 - Św. Ewarysta Papieża i Męczennika* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-26-2016)
+10.27 - Wigilja Śś. Szymona i Judy Apostołów (Divino Afflatu)* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Divino%20Afflatu&lang2=Polski&browsertime=10-27-2016)
+10.28 - Śś. Szymona i Judy Apostołów* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-28-2016)
+10.31 - Wigilja Wszystkich Świętych (Divino Afflatu) | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Divino%20Afflatu&lang2=Polski&browsertime=10-31-2016)
+Ostatnia niedziela października - Święto Chrystusa Króla* | 2016-09-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-30-2016)
 11.11 - Świętego Marcina, Biskupa i Wyznawcy* | 2015-11-11 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-11-2016)
 11.21 - Ofiarowanie Najświętszej Maryi Panny* | 2015-11-20 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-21-2016)
 11.25 - Świętej Katarzyny, Dziewicy i Męczennicy* | 2015-11-23 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-25-2016)
@@ -542,4 +567,4 @@ Małe Oficjum o NMP (Per Annum) | 2016-08-29 | [Parvum B.M.V](http://divinumoffi
 
 \* braki w Matutinum
 
-###### Data ostatniej aktualizacji tej strony: 2016-08-29
+###### Data ostatniej aktualizacji tej strony: 2016-09-30
