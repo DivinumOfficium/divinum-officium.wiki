@@ -10,10 +10,10 @@ Ferie per annum zostały wycięte z wiki w dniu 2016-10-06, ponieważ linki do n
 
 Tekst | Data dodania | Link
 ----- | -------------|-----
-1. Niedziela Adwentu* | 2015-11-28 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-27-2016)
-2. Niedziela Adwentu* | 2015-11-24 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-4-2016)
-3. Niedziela Adwentu* | 2015-12-01 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-11-2016)
-4. Niedziela Adwentu* | 2015-12-01 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-18-2016)
+I Niedziela Adwentu* | 2015-11-28 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-27-2016)
+II Niedziela Adwentu* | 2015-11-24 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-4-2016)
+III Niedziela Adwentu* | 2015-12-01 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-11-2016)
+IV Niedziela Adwentu* | 2015-12-01 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-18-2016)
 12.24 - Wigilia Bożego Narodzenia | 2015-12-22 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-24-2016)
 
 ## Okres Bożego Narodzenia
@@ -32,11 +32,11 @@ Tekst | Data dodania | Link
 Tekst | Data dodania | Link
 ----- | -------------|-----
 Uroczystość Świętej Rodziny* | 2015-12-11 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=1-10-2016)
-2. Niedziela po Objawieniu | 2016-01-09 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=1-15-2017)
-3. Niedziela po Objawieniu* | 2016-01-30 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=1-22-2017)
-4. Niedziela po Objawieniu* | 2016-01-30 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=1-29-2017)
-5. Niedziela po Objawieniu* | 2015-11-12 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-6-2016)
-6. Niedziela po Objawieniu* | 2015-11-12 |[2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-13-2016)
+II Niedziela po Objawieniu | 2016-01-09 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=1-15-2017)
+III Niedziela po Objawieniu* | 2016-01-30 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=1-22-2017)
+IV Niedziela po Objawieniu* | 2016-01-30 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=1-29-2017)
+V Niedziela po Objawieniu* | 2015-11-12 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-6-2016)
+VI Niedziela po Objawieniu* | 2015-11-12 |[2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-13-2016)
 
 ## Przedpoście
 
@@ -82,7 +82,7 @@ Wtorek IV tygodnia Wielkiego Postu | 2016-02-11 | [2016](http://divinumofficium.
 Czwartek IV tygodnia Wielkiego Postu | 2016-02-11 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=3-10-2016)
 Piątek IV tygodnia Wielkiego Postu | 2016-02-11 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=3-11-2016)
 Sobota IV tygodnia Wielkiego Postu | 2016-02-11 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=3-12-2016)
-1. Niedziela Męki Pańskiej* | 2016-02-24 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=3-13-2016)
+I Niedziela Męki Pańskiej* | 2016-02-24 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=3-13-2016)
 Poniedziałek tygodnia Męki Pańskiej | 2016-02-24 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=3-14-2016)
 Wtorek tygodnia Męki Pańskiej | 2016-02-24 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=3-15-2016)
 Środa tygodnia Męki Pańskiej* | 2016-02-24 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=3-16-2016)
