@@ -194,6 +194,11 @@ II Tydzień Października* | 2016-09-16 | [Nd 2016](http://divinumofficium.com/c
 III Tydzień Października* | 2016-09-16 | [Nd 2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-16-2016)
 IV Tydzień Października* | 2016-09-16 | [Nd 2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-23-2016)
 V Tydzień Października (Święto Chrystusa Króla)* | 2016-09-16 | [Nd 2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=10-30-2016)
+I Tydzień Listopada* | 2016-11-02 | [Nd 2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-05-2017)
+II Tydzień Listopada* | 2016-11-02 | ?
+III Tydzień Listopada* | 2016-11-02 | [Nd 2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-12-2017)
+IV Tydzień Listopada* | 2016-11-02 | [Nd 2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-19-2017)
+V Tydzień Listopada* | 2016-11-02 | [Nd 2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-26-2017)
 XII Tydzień po Pięćdziesiątnicy* | 2016-07-01 | [Nd 2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=08-07-2016)
 XIII Tydzień po Pięćdziesiątnicy* | 2016-07-01 | [Nd 2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=08-14-2016)
 XIV Tydzień po Pięćdziesiątnicy* | 2016-08-04 | [Nd 2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=08-21-2016)
@@ -442,4 +447,4 @@ Małe Oficjum o NMP (Per Annum) | 2016-08-29 | [Parvum B.M.V](http://divinumoffi
 
 \* braki w Matutinum (jeśli gwiazdka jest przy wpisie dotyczącym tygodnia, to zwykle dotyczy niedzieli)
 
-###### Data ostatniej aktualizacji tej strony: 2016-10-06
+###### Data ostatniej aktualizacji tej strony: 2016-11-07
