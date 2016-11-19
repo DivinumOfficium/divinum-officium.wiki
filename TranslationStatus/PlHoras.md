@@ -10,10 +10,10 @@ Ferie per annum zostały wycięte z wiki w dniu 2016-10-06, ponieważ linki do n
 
 Tekst | Data dodania | Link
 ----- | -------------|-----
-I Niedziela Adwentu* | 2015-11-28 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-27-2016)
-II Niedziela Adwentu* | 2015-11-24 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-4-2016)
-III Niedziela Adwentu* | 2015-12-01 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-11-2016)
-IV Niedziela Adwentu* | 2015-12-01 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-18-2016)
+I Tydzień Adwentu* | 2016-11-19 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-27-2016)
+II Tydzień Adwentu* | 2016-11-19 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-4-2016)
+III Tydzień Adwentu* | 2016-11-19 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-11-2016)
+IV Tydzień Adwentu* | 2016-11-19 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-18-2016)
 12.24 - Wigilia Bożego Narodzenia | 2015-12-22 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-24-2016)
 
 ## Okres Bożego Narodzenia
