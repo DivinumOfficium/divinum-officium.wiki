@@ -453,8 +453,16 @@ Ostatnia niedziela października - Święto Chrystusa Króla* | 2016-09-26 | [20
 11.29 - Św. Saturnina Męczennika* | 2016-11-17 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-29-2016)
 11.29 - Wigilja Św. Andrzeja Apostoła (DO)* | 2016-11-17 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Divino%20Afflatu&lang2=Polski&browsertime=11-29-2016)
 11.30 - Św. Andrzeja Apostoła* | 2016-11-17 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=11-30-2016)
+12.02 - Św. Bibjanny Dziewicy i Męczenniki* | 12-01-2016 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-02-2016)
+12.03 - Św. Franciszka Ksawerego Wyznawcy* | 12-01-2016 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-03-2016)
 12.04 - Świętego Piotra Chryzologa, Biskupa Wyznawcy i Doktora Kościoła* | 2015-12-04 | [2015](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-4-2015)
+12.05 - Św. Saby Opata | 12-01-2016 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-05-2016)
+12.06 - Św. Mikołaja Biskupa i Wyznawcy* | 12-01-2016 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-06-2016)
+12.07 - Św. Ambrożego Biskupa Wyznawcy i Doktora Kościoła *| 12-01-2016 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-07-2016)
 12.08 - Niepokalane Poczęcie N. M. P. | 2015-11-30 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-08-2016)
+12.11 - Św. Damazego Papieża i Wyznawcy* | 12-01-2016 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-11-2017)
+12.13 - Św. Łucji Dziewicy i Męczenniki* | 12-01-2016 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-13-2016)
+12.16 - Św. Euzebjusza Biskupa i Męczennika* | 12-01-2016 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-16-2016)
 12.21 - Św. Tomasza, Apostoła | 2015-11-30 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-21-2016)
 
 ## Inne
@@ -473,4 +481,4 @@ Małe Oficjum o NMP (Per Annum, Adwent) | 2016-08-29 | [Parvum B.M.V](http://div
 
 \* braki w Matutinum (jeśli gwiazdka jest przy wpisie dotyczącym tygodnia, to zwykle dotyczy niedzieli)
 
-###### Data ostatniej aktualizacji tej strony: 2016-11-22
+###### Data ostatniej aktualizacji tej strony: 2016-12-02
