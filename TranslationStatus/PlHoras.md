@@ -481,4 +481,4 @@ Małe Oficjum o NMP | 2016-08-29 | [Parvum B.M.V](http://divinumofficium.com/cgi
 
 \* braki w Matutinum (jeśli gwiazdka jest przy wpisie dotyczącym tygodnia, to zwykle dotyczy niedzieli)
 
-###### Data ostatniej aktualizacji tej strony: 2016-12-02
+###### Data ostatniej aktualizacji tej strony: 2016-12-21
