@@ -26,6 +26,12 @@ Tekst | Data dodania | Link
 12.28 - Świętych Młodzianków | 2015-12-12 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-28-2016)
 12.29 - Św. Tomasza, Biskupa i Męczennika | 2015-12-12 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=12-29-2016)
 01.01 - Obrzezanie Pańskie* | 2015-12-12 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=1-1-2016)
+01.02 - Oktawa Św. Szczepana Pierwszego Męczennika (Divino Afflatu)* | 2016-12-31 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Divino%20Afflatu&lang2=Polski&browsertime=01-02-2016)
+01.03 - Oktawa Św. Jana (Divino Afflatu)* | 2016-12-31 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Divino%20Afflatu&lang2=Polski&browsertime=01-03-2017)
+01.04 - Oktawa Św. Młodzianków (Divino Afflatu)* | 2016-12-31 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Divino%20Afflatu&lang2=Polski&browsertime=01-04-2016)
+01.05 - Wigilja Objawienia (Divino Afflatu)* | 2016-12-31 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Divino%20Afflatu&lang2=Polski&browsertime=01-05-2016)
+01.05 - Piąty dzień stycznia* | 2016-12-31 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=01-05-2016)
+01.06 - Objawienie Pańskie* | 2016-12-31 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=01-06-2016)
 
 ## Okres po Objawieniu
 
@@ -216,9 +222,22 @@ XXIV i Ostatni Tydzień po Pięćdziesiątnicy* | 2016-08-26 | [Nd 2018](http://
 ## Oficja Własne o Świętych
 Tekst | Data dodania | Link
 ----- | -------------|-----
+01.14 - Św. Hilarego Biskupa Wyznawcy Doktora Kościoła* | 2016-12-31 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=01-14-2016)
 01.15 - Św. Pawła, Pierwszego Pustelnika i Wyznawcy | 2016-01-09 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=1-15-2016)
+01.16 - Św. Marcelego Papieża i Męczennika* | 2016-12-31 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=01-16-2016)
+01.17 - Św. Antoniego Opata* | 2016-12-31 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=01-17-2017)
+01.18 - Św. Pryski Dziewicy* | 2016-12-31 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=01-18-2016)
 01.18 - Katedry Św. Piotra, Apostoła (przed 1960)* | 2016-01-09 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Reduced%201955&lang2=Polski&browsertime=1-18-2017)
+01.19 - Św. Marjusza i Towarzyszy Męczenników* | 2016-12-31 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=01-19-2016)
+01.20 - Śś. Fabjana i Sebastjana Męczenników* | 2016-12-31 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=01-20-2016)
+01.21 - Św. Agnieszki Dziewicy i Męczenniczki* | 2016-12-31 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=01-21-2016)
+01.22 - Śś. Wincentego i Anastazego Męczenników* | 2016-12-31 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=01-22-2016)
+01.23 - Św. Rajmunda z Pennafortu Wyznawcy* | 2016-12-31 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=01-23-2016)
+01.24 - Św. Tymoteusza Biskupa i Męczennika* | 2016-12-31 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=01-24-2017)
 01.25 - Nawrócenie św. Pawła Apostoła* | 2016-01-30 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=1-25-2016)
+01.26 - Św. Polikarpa Biskupa i Męczennika* | 2016-12-31 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=01-26-2016)
+01.27 - Św. Jana Chryzostoma Biskupa Wyznawcy Doktora Kościoła* | 2016-12-31 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=01-27-2016)
+01.28 - Św. Piotra Nolasco Wyznawcy* | 2016-12-31 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=01-28-2016)
 01.29 - Św. Franciszka Salezego Biskupa Wyznawcy i Doktora Kościoła | 2016-01-30 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=1-29-2016)
 01.30 - Św. Martyny Panny i Męczennicy | 2016-02-08 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=1-30-2016)
 01.31 - Św. Jana Bosco Wyznawcy* | 2016-02-08 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=1-31-2017)
@@ -481,4 +500,4 @@ Małe Oficjum o NMP | 2016-08-29 | [Parvum B.M.V](http://divinumofficium.com/cgi
 
 \* braki w Matutinum (jeśli gwiazdka jest przy wpisie dotyczącym tygodnia, to zwykle dotyczy niedzieli)
 
-###### Data ostatniej aktualizacji tej strony: 2016-12-21
+###### Data ostatniej aktualizacji tej strony: 2017-01-03
