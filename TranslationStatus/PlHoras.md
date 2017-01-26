@@ -1,10 +1,8 @@
 # Divinumofficium.com - status polskiego tłumaczenia tekstów brewiarza
 
-Brewiarz monastyczny jest niekompletny (brakuje na przykład źródeł hymnów). Priorytetem jest doprowadzenie brewiarza wg rubryk 1960 (obecnie obowiązujących) do funkcjonalności diurnału (wszystko poza Matutinum).
+Brewiarz monastyczny jest niekompletny (brakuje na przykład źródeł hymnów). Priorytetem jest doprowadzenie brewiarza wg rubryk 1960 (obecnie obowiązujących) do funkcjonalności diurnału (wszystko poza Matutinum). Obecnie brakuje pojedynczych świąt.
 
-Niektóre linki w Sanktorale prowadzą do wersji oficjum z roku 1955, pomimo ich obecności w nowszych. Chodzi o to, by móc podejrzeć teksty Matutinum, co jest niemożliwe w nowszych rubrykach, z uwagi na coroczną precedencję ferii Wielkiego Postu. Ogólnie starałem się dobierać linki tak, by rzeczywiście prowadziły do danego oficjum. W przypadku ferii (zwłaszcza poza Wielkim Postem) jest to jednak utrudnione, więc szukam zwykle dnia, w którym następuje okurencja ze świętem co najwyżej trzeciej klasy (czytania biblijne są wtedy z ferii).
-
-Ferie per annum zostały wycięte z wiki w dniu 2016-10-06, ponieważ linki do nich przyporządkowane wprowadzały w błąd (od sierpnia cykl czytań nie zależy od numeru niedzieli względem Zesłania, tylko od numeru niedzieli w danym miesiącu). Dla zaznaczenia, że pliki dotyczące dni w tygodniu zostały obrobione, wpisy dotyczące niedziel per annum zostały przemianowane na wpisy dotyczące tygodni per annum (linki wciąż prowadzą do niedziel). Analogicznie potraktowano nowo wprowadzone wpisy dotyczące n-tych niedziel miesiąca (wspomniany inny cykl czytań obowiązujący od sierpnia).
+Niektóre linki w Sanktorale prowadzą do wersji oficjum z roku 1955, pomimo ich obecności w nowszych. Chodzi o to, by móc podejrzeć teksty Matutinum, co jest niemożliwe w nowszych rubrykach, z uwagi na coroczną precedencję ferii Wielkiego Postu. Ogólnie starano się dobierać linki tak, by rzeczywiście prowadziły do danego oficjum. W przypadku ferii (zwłaszcza poza Wielkim Postem) jest to jednak utrudnione, więc podany jest zwykle link do dnia, w którym następuje okurencja ze świętem co najwyżej trzeciej klasy (czytania biblijne są wtedy z ferii).
 
 ## Adwent
 
@@ -291,13 +289,32 @@ Tekst | Data dodania | Link
 04.28 - Św. Pawła od Krzyża Wyznawcy* | 2016-04-11 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=4-28-2016)
 04.29 - Św. Piotra Męczennika* | 2016-04-11 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=4-29-2016)
 04.30 - Św. Katarzyny Sjeneńskiej Dziewicy* | 2016-04-11 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=4-30-2016)
-05.01 - Śś. Filipa i Jakóba Apostołów (1955)* | 2016-04-23 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Reduced%201955&lang2=Polski&browsertime=5-1-2017)
-05.02 - Św. Atanazego Wyznawcy i Doktora Kościóła* | 2016-04-23 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-2-2016)
-05.03 - Znalezienie Drzewa Krzyża Świętego (1955)* | 2016-04-23 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Reduced%201955&lang2=Polski&browsertime=5-3-2016)
-05.04 - Św. Moniki Wdowy* | 2016-04-23 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-4-2017)
-05.05 - Św. Piusa V Papieża i Wyznawcy* | 2016-04-23 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-5-2017)
-05.06 - Św. Jana Apostoła przed Bramą Latyńską* (1955) | 2016-04-23 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Reduced%201955&lang2=Polski&browsertime=5-6-2016)
-05.07 - Św. Stanisława Biskupa i Męczennika* | 2016-04-23 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=5-7-2016)
+05.01 - Śś. Filipa i Jakóba Apostołów (1955)* | 2017-01-26 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Reduced%201955&lang2=Polski&browsertime=05-01-2017)
+05.02 - Św. Atanazego Wyznawcy i Doktora Kościoła* | 2017-01-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-02-2016)
+05.03 - Znalezienie Drzewa Krzyża Świętego (1955)* | 2017-01-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Reduced%201955&lang2=Polski&browsertime=05-03-2016)
+05.04 - Św. Moniki Wdowy* | 2017-01-26 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-04-2017)
+05.05 - Św. Piusa V Papieża i Wyznawcy* | 2017-01-26 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-05-2017)
+05.06 - Św. Jana Apostoła przed Bramą Latyńską (1955)* | 2017-01-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Reduced%201955&lang2=Polski&browsertime=05-06-2016)
+05.07 - Św. Stanisława Biskupa i Męczennika* | 2017-01-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-07-2016)
+05.08 - Ukazanie się Św. Michała Archanioła (1955)* | 2017-01-26 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Reduced%201955&lang2=Polski&browsertime=05-08-2017)
+05.09 - Św. Grzegorza z Nazjanzu Biskupa Wyznawcy i Doktora Kościoła* | 2017-01-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-09-2016)
+05.10 - Św. Antonina Biskupa i Wyznawcy* | 2017-01-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-10-2016)
+05.12 - Śś. Nereusza, Achilleusza i Domicylli i Pankracego Męczenników* | 2017-01-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-12-2016)
+05.13 - Św. Roberta Bellarmina Biskupa Wyznawcy i Doktora Kościoła* | 2017-01-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-13-2016)
+05.14 - Św. Bonifacego Męczennika* | 2017-01-26 | [2018](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-14-2018)
+05.15 - Św. Jana Chrzciciela de la Salle Wyznawcy* | 2017-01-26 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-15-2017)
+05.16 - Św. Ubalda Biskupa Wyznawcy* | 2017-01-26 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-16-2017)
+05.17 - Św. Paschalisa Baylon Wyznawcy* | 2017-01-26 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-17-2017)
+05.18 - Św. Wenancjusza Męczennika* | 2017-01-26 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-18-2017)
+05.19 - Św. Piotra Celestyna Papieża Wyznawcy* | 2017-01-26 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-19-2017)
+05.20 - Św. Bernardyna Seneńskiego Wyznawcy* | 2017-01-26 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-20-2017)
+05.25 - Św. Grzegorza VII Papieża i Wyznawcy* | 2017-01-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-25-2016)
+05.26 - Św. Filipa Nereusza Wyznawcy* | 2017-01-26 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-26-2017)
+05.27 - Św. Bedy Czcigodnego Wyznawcy i Doktora Kościoła* | 2017-01-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-27-2016)
+05.28 - Św. Augustyna z Kantorbery Biskupa Wyznawcy* | 2017-01-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-28-2016)
+05.29 - Św. Marji Magdaleny Pazzi* | 2017-01-26 | [2017](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-29-2017)
+05.30 - Św. Feliksa Papieża i Męczennika* | 2017-01-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-30-2016)
+05.31 - Najświętszej Marji Panny Królowej* | 2017-01-26 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=05-31-2016)
 06.02 - Śś. Marcelina, Piotra i Erazma Męczenników* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-2-2016)
 06.04 - Św. Franciszka Caracciolo Wyznawcy* | 2016-06-03 | [2016](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-4-2016)
 06.05 - Św. Bonifacego Biskupa i Męczennika* | 2016-06-03 | [2018](http://divinumofficium.com/cgi-bin/horas/officium.pl?version=Rubrics%201960&lang2=Polski&browsertime=6-5-2018)
@@ -500,4 +517,4 @@ Małe Oficjum o NMP | 2016-08-29 | [Parvum B.M.V](http://divinumofficium.com/cgi
 
 \* braki w Matutinum (jeśli gwiazdka jest przy wpisie dotyczącym tygodnia, to zwykle dotyczy niedzieli)
 
-###### Data ostatniej aktualizacji tej strony: 2017-01-03
+###### Data ostatniej aktualizacji tej strony: 2017-01-26
