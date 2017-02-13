@@ -20,16 +20,16 @@ http://divinumofficium.com/cgi-bin/missa/missa.pl?lang2=Polski&Propers=1&date=11
 
 ## Cele
 
-1. **Mszalik na niedziele i święta wg rubryk 1960** – części stałe oraz formularze dla dni 1 i 2 klasy
-2. **Mszalik na niedziele i święta wg rubryk 1960** – ebook w formacie *epub* i *mobi*
-3. **Mszalik codzienny wg rubryk 1960** – części stałe oraz formularze dla wszystkich dni
-4. **Mszalik historyczny** – części stałe oraz formularze dla dni wg rubryk innych innych niż 1960
+1. **Mszalik na niedziele i święta wg rubryk 1960** – części stałe oraz formularze dla dni 1 i 2 klasy.  
+Zrealizowany. Wykaz wszystkich dostępnych tłumaczeń znajduje się w tabelach poniżej.
 
-Aktualnie **cel 1.** jest **zrealizowany**. Wykaz wszystkich dostępnych tłumaczeń znajduje się poniżej.
+2. **Mszalik na niedziele i święta wg rubryk 1960** – ebook w formacie *epub* i *mobi*  
+Zrealizowany. [Epub](https://drive.google.com/open?id=0B4_xHxezC4PzQ2dhc0Nqb0lnY1k), [Mobi](https://goo.gl/ooxNq8)
 
-**cel 2.** jest zrealizowany w ok. **50%**.
+3. **Mszalik codzienny wg rubryk 1960** – części stałe oraz formularze dla wszystkich dni.  
+Przetłumaczone miesiące: październik, listopad, grudzień, styczeń, luty, marzec.
 
-
+4. **Mszalik historyczny** – części stałe oraz formularze dla dni wg rubryk innych innych niż 1960.
 ## Adwent
 
 Tekst | Klasa | Data dodania | Link
