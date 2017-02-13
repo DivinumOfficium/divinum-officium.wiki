@@ -24,7 +24,7 @@ http://divinumofficium.com/cgi-bin/missa/missa.pl?lang2=Polski&Propers=1&date=11
 Zrealizowany. Wykaz wszystkich dostępnych tłumaczeń znajduje się w tabelach poniżej.
 
 2. **Mszalik na niedziele i święta wg rubryk 1960** – ebook w formacie *epub* i *mobi*  
-Zrealizowany. [Epub](https://drive.google.com/open?id=0B4_xHxezC4PzQ2dhc0Nqb0lnY1k), [Mobi](https://goo.gl/ooxNq8)
+Zrealizowany. [Epub](https://drive.google.com/open?id=0B4_xHxezC4PzQ2dhc0Nqb0lnY1k), [Mobi](https://drive.google.com/file/d/0B4_xHxezC4PzcmxTbWlPVTlYOG8/view)
 
 3. **Mszalik codzienny wg rubryk 1960** – części stałe oraz formularze dla wszystkich dni.  
 Przetłumaczone miesiące: październik, listopad, grudzień, styczeń, luty, marzec.
