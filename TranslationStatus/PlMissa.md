@@ -27,7 +27,7 @@ Zrealizowany. Wykaz wszystkich dostępnych tłumaczeń znajduje się w tabelach 
 Zrealizowany. [Epub](https://drive.google.com/open?id=0B4_xHxezC4PzQ2dhc0Nqb0lnY1k), [Mobi](https://drive.google.com/file/d/0B4_xHxezC4PzcmxTbWlPVTlYOG8/view)
 
 3. **Mszalik codzienny wg rubryk 1960** – części stałe oraz formularze dla wszystkich dni.  
-Przetłumaczone miesiące: październik, listopad, grudzień, styczeń, luty, marzec.
+Przetłumaczone miesiące: październik - kwiecień.
 
 4. **Mszalik historyczny** – części stałe oraz formularze dla dni wg rubryk innych innych niż 1960.
 ## Adwent
