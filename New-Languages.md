@@ -4,7 +4,7 @@ All text files containing the texts in modern languages should be in UTF-8 encod
 
 First, we ask that you please familiarize yourself with the directory structure of our files found in this GitHub repository, as well as the the syntax used by the program in www/horas/Help/technical.html.
 
-Files for the Proprium de Tempore are found in the folder web/www/horas/.../Tempora. The files for the Common are found in ~/Commune, and the files for the Proprium Sanctorum are found in ~/Sancti. The folders for the monastic breviary are marked by the letter M (donc, TemporaM.) There are three folders for the Martyrologium in Latin, but for modern languages, one folder will suffice. The Ordinary and the tests such as the chapter, the responsories, and the versicles are found, for the most part, in the folders ~/Ordinarium and ~/Psalterium.
+Files for the Proprium de Tempore are found in the folder web/www/horas/.../Tempora. The files for the Common are found in ~/Commune, and the files for the Proprium Sanctorum are found in ~/Sancti. The folders for the monastic breviary are marked by the letter M (thus, TemporaM.) There are three folders for the Martyrologium in Latin, but for modern languages, one folder will suffice. The Ordinary and the tests such as the chapter, the responsories, and the versicles are found, for the most part, in the folders ~/Ordinarium and ~/Psalterium.
 
 In the individual files, the sections [Rank] and the [Rule] must remain as they are. However, only the liturgical texts themselves are to be edited, that is to say, the texts which are found under the headings [Lectio1], [Ant Vespera 3], [Ant 2], etc. 
 
