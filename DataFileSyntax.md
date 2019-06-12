@@ -1,6 +1,6 @@
 # Introduction #
 
-More wide-ranging but rather out-of-date documentation is available at http://divinumofficium.com/www/horas/Help/brevitechnical.html.
+More wide-ranging documentation is available at http://divinumofficium.com/www/horas/Help/technical.html.
 
 # Syntax #
 
