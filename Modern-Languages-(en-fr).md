@@ -1,4 +1,4 @@
-# Adding New Languages
+# Adding New Languages - English
 
 All text files containing the texts in modern languages should be in UTF-8 encoding and .txt format.
 
@@ -16,7 +16,12 @@ It is very important to please ensure that all texts used are either public doma
 
 Credits for your work and for the necessary copyrights should be placed on www/horas/Help/credits.html.
 
+# En français
 
+Les fichiers du latin (web/www/horas/Latin) sont en format *.txt et doivent rester en format UTF-8. Il est possible d’employer ce qu’on trouve dans le fichier latin et simplement copier les textes français et les coller en place du latin. On peut faire la même chose avec les fichiers d’anglais, si vous voulez.
 
+Vous pourriez voir les fichiers pour le Proprium de Tempore dans le dossier web/www/horas/Latin/Tempora. Les fichiers pour le commun se trouvent en ~/Commune, et ceux pour le Proprium Sanctorum se trouvent en ~/Sancti. Pareillement, les dossiers pour le bréviaire monastique sont marqués par M (donc, TemporaM.) Il y a trois formats pour le Martyrologe en latin, mais pour le français, un seul traduction suffira. L’ordinaire et les textes comme le chapitre, les réponses, et les versets se trouvent pour la plupart dans les dossiers ~/Ordinarium et ~/Psalterium.
+
+Dans les fichiers individuels, les sections [Rank] et le [Rule] doivent rester comme ils se trouvent. Cependant, ce sont seulement les textes liturgiques dans les fichiers qui doivent changer, c’est-à-dire [Lectio1], [Ant Vespera 3], [Ant 2], etc. 
 
 
